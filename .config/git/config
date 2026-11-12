@@ -44,7 +44,7 @@
   date = short
   follow = true
 [branch]
-  autosetupmerge = true
+  autosetupmerge = simple
   sort = -committerdate
 [alias]
   sw = switch
