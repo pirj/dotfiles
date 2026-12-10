@@ -3,6 +3,7 @@ tap "daipeihust/tap"
 tap "homebrew/bundle"
 tap "homebrew/services"
 tap "jackielii/tap"
+tap "pirj/tap"
 tap "skatkov/tap"
 # Plugin manager for zsh, inspired by antigen and antibody
 brew "antidote"
@@ -48,6 +49,18 @@ brew "libgit2"
 brew "eza"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# OpenType text shaping engine
+brew "harfbuzz"
+# LLM inference in C/C++
+brew "llama.cpp"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Play, record, convert, and stream many audio and video codecs
+brew "ffmpeg-full"
+# Recreation of the Heroes of Might and Magic II game engine
+brew "fheroes2"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GNU awk utility
@@ -74,16 +87,12 @@ brew "git-imerge"
 brew "gnhf"
 # GNU implementation of the famous stream editor
 brew "gnu-sed"
-# GNU Transport Layer Security (TLS) Library
-brew "gnutls"
 # X.509 and CMS library
 brew "libksba"
 # GNU Privacy Guard (OpenPGP)
 brew "gnupg"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
-# OpenType text shaping engine
-brew "harfbuzz"
 # Improved top (interactive process viewer)
 brew "htop"
 # Spell checker and morphological analyzer
@@ -100,8 +109,6 @@ brew "unbound"
 brew "python@3.14"
 # CLI for SQLite Databases with auto-completion and syntax highlighting
 brew "litecli"
-# LLM inference in C/C++
-brew "llama.cpp"
 # Find what models run on your hardware
 brew "llmfit"
 # Package manager for the Lua programming language
@@ -114,6 +121,8 @@ brew "markdown"
 brew "memex"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Fast and minimal text editor
+brew "mitos"
 # Command-line music player client for mpd
 brew "mpc"
 # Music Player Daemon
@@ -182,12 +191,12 @@ brew "stripe-cli"
 brew "stripe-mock"
 # Feature-rich console based todo list manager
 brew "task"
+# Terminal user interface for taskwarrior
+brew "taskwarrior-tui"
 # Cross-platform library for building Telegram clients
 brew "tdlib"
 # User interface to the TELNET protocol
 brew "telnet"
-# OCR (Optical Character Recognition) engine
-brew "tesseract"
 # Code-search similar to ack
 brew "the_silver_searcher"
 # Command-line time tracking application
@@ -234,17 +243,21 @@ brew "xcodegen"
 brew "yq"
 # Feature-rich command-line audio/video downloader
 brew "yt-dlp"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
 # UNIX shell (command interpreter)
 brew "zsh"
 # Coding agent with the IDE wired in
 brew "can1357/tap/omp", trusted: true
 # Switch your input method through terminal
 brew "daipeihust/tap/im-select", trusted: true
+# Taskwarrior for one human and the AI assistants who work for them
+brew "pirj/tap/taskwarrior-squire", trusted: true
 # GPU-accelerated terminal emulator
 cask "alacritty"
 # Distribution of the Python and R programming languages for scientific computing
 cask "anaconda"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Terminal-based AI coding assistant
 cask "claude-code"
@@ -256,6 +269,7 @@ cask "dexed"
 cask "draw-things"
 # Web browser
 cask "firefox"
+# Monospaced pixel typeface inspired by early computer interfaces
 cask "font-departure-mono"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
