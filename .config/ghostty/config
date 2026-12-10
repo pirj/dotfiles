@@ -90,3 +90,9 @@ keybind = ctrl+key_v=paste_from_clipboard
 # fn+Return emits keypad Enter on macOS, hence the second binding.
 keybind = shift+enter=text:\x0a
 keybind = numpad_enter=text:\x0a
+
+# [input]
+# Option must reach the terminal as Alt (ESC prefix), not a composed
+# character: option-k otherwise types "˚" and omp never sees alt+k.
+# Use "left" here if the right Option should keep composing characters.
+macos-option-as-alt = true
