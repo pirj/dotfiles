@@ -325,3 +325,4 @@ MLXModels/
 .task/taskchampion.sqlite3
 .orbstack
 OrbStack
+.omp

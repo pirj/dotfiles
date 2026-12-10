@@ -1,5 +1,6 @@
 {
   "trustedformulae": [
+    "can1357/tap/omp",
     "daipeihust/tap/im-select",
     "pirj/tap/taskwarrior-squire"
   ],

@@ -1,0 +1,3 @@
+# Fn+F7 / Fn+F8: layout-independent fallback when Option/Meta is unavailable.
+app.transcript.previousPrompt: [alt+k, f7]
+app.transcript.nextPrompt: [alt+j, f8]

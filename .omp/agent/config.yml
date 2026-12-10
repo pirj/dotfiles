@@ -1,0 +1,12 @@
+modelRoles:
+  default: deepseek/deepseek-v4-flash
+symbolPreset: nerd
+composer:
+  shape: rail
+theme:
+  dark: titanium
+update:
+  auto: false
+setupVersion: 3
+tui:
+  screen: fullscreen

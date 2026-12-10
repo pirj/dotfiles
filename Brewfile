@@ -1,3 +1,4 @@
+tap "can1357/tap"
 tap "daipeihust/tap"
 tap "homebrew/bundle"
 tap "homebrew/services"
@@ -235,6 +236,8 @@ brew "yq"
 brew "yt-dlp"
 # UNIX shell (command interpreter)
 brew "zsh"
+# Coding agent with the IDE wired in
+brew "can1357/tap/omp", trusted: true
 # Switch your input method through terminal
 brew "daipeihust/tap/im-select", trusted: true
 # GPU-accelerated terminal emulator
