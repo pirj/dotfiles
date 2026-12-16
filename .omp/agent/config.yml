@@ -10,3 +10,5 @@ update:
 setupVersion: 3
 tui:
   screen: fullscreen
+memory:
+  backend: sharpshooter
