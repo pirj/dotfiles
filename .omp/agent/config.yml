@@ -10,5 +10,6 @@ update:
 setupVersion: 3
 tui:
   screen: fullscreen
+  vimMode: true
 memory:
   backend: sharpshooter
