@@ -75,8 +75,6 @@ brew "gh"
 brew "git"
 # Automatic git commit --fixup
 brew "git-absorb"
-# Small git utilities
-brew "git-extras"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
 # Extensions to follow Vincent Driessen's branching model
