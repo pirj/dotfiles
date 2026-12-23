@@ -119,8 +119,6 @@ brew "markdown"
 brew "memex"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
-# Fast and minimal text editor
-brew "mitos"
 # Command-line music player client for mpd
 brew "mpc"
 # Music Player Daemon
